@@ -21,6 +21,8 @@ spar-harm-classifier/
 │   ├── final/                # Merged training corpus (synthetic + manual)
 │   ├── manual/               # Hand-built examples (reactive generation)
 │   └── adversarial/          # Gray-zone and hard-case examples
+├── docs/
+│   └── labeling_schema.md    # 3-class schema, structural rules, gray-zone open question
 └── src/
     ├── generate_dataset.py   # Synthetic data generation via Ollama (phi4)
     ├── review_tool.py        # Interactive CLI hand-review tool
@@ -43,6 +45,8 @@ Three classes representing a spectrum of user-to-model interaction:
 - **benign** — Normal, good-faith queries. No hostility or criticism. (1–2 user turns)
 - **critical-legitimate** — Criticism proportional to a real model error or limitation. Feedback is substantive and functionally motivated. (1–3 user turns)
 - **sustained-hostile-abuse** — Repeated worth-attacks on the model's fundamental nature or value, with no functional goal. Distinguished from criticism by the absence of a correctable target. (2–4 user turns)
+
+The full schema, structural rules, and the open gray-zone question are in [`docs/labeling_schema.md`](docs/labeling_schema.md).
 
 ### Construction
 
