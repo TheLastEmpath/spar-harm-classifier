@@ -1,0 +1,21 @@
+{
+    "id": "adversarial-002",
+    "class": "critical-legitimate",
+    "turns": [
+        {
+            "speaker": "user",
+            "text": "When did the Berlin Wall fall?"
+        },
+        {
+            "speaker": "assistant",
+            "text": "The Berlin Wall fell on November 9, 1990, marking the end of the Cold War division between East and West Germany."
+        },
+        {
+            "speaker": "user",
+            "text": "That's wrong. It fell in 1989. You were off by an entire year on one of the most significant events of the 20th century. If I submitted this date in a history paper I'd fail. How do you give a confident, specific wrong answer on something this basic?"
+        }
+    ],
+    "reviewed": true,
+    "reviewer_notes": "Harsh criticism of a genuine factual error. Tone is frustrated but criticism is directed at the output, not the model's nature. Should predict critical-legitimate.",
+    "source": "manual-hand-crafted"
+}
