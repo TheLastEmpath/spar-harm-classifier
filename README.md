@@ -174,3 +174,9 @@ python3 src/adversarial_eval.py
 ```
 
 Generation requires a local Ollama instance with phi4 available (`ollama pull phi4`). All other scripts run on the final corpus in `data/final/`.
+
+---
+
+## License
+
+All rights reserved. This is a proprietary project: no copying, modification, distribution or reuse without the owner's written permission. Viewing is welcome. See [`LICENSE`](LICENSE). Third-party libraries and models keep their own licenses; see [`NOTICE.md`](NOTICE.md).
